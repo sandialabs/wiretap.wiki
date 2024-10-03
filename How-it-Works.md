@@ -2,7 +2,7 @@
 
 ![Wiretap E2EE Architecture](media/Wiretap_E2EE.svg?raw=true)
 
-(Click image to view enlarged version)
+([Click here to view enlarged version](https://raw.githubusercontent.com/wiki/sandialabs/wiretap/media/Wiretap_E2EE.svg))
 </div>
 
 # Relay Network
